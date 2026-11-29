@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import { CONTENT_DATES, formatContentDate, toDateModified } from '../data/contentDates';
 
 const title = "Fallen Lineage Tier List – Best Classes Ranked";
 const description = "Explore the Fallen Lineage class tier list evaluation framework. Review testing criteria and current ranking status for all 6 character archetypes.";
@@ -11,8 +12,8 @@ const siblingLinks = [
   { title: "Trello Notice", href: "/trello", desc: "No official board — real Discord and group links inside." }
 ];
 
-const lastUpdatedDate = "November 29, 2026";
-const dateModified = new Date().toISOString();
+const lastUpdatedDate = formatContentDate(CONTENT_DATES.tierList);
+const dateModified = toDateModified(CONTENT_DATES.tierList);
 
 const classesStatus = [
   { name: "Warrior", icon: "🛡️", badgeClass: "badge-warrior", role: "Tank / Frontline Melee", status: "Pending Verification", note: "Testing solo clear stability and damage mitigation." },

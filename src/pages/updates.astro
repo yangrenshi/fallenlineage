@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import { CONTENT_DATES, formatContentDate, toDateModified } from '../data/contentDates';
 
 const title = "Fallen Lineage Update Notes & Patch History";
 const description = "Track official patch notes and update history for Fallen Lineage on Roblox. Review development status and real community channels for latest game news.";
@@ -11,8 +12,8 @@ const siblingLinks = [
   { title: "Community Hubs", href: "/trello", desc: "Inspect real developer channels for upcoming news." }
 ];
 
-const lastUpdatedDate = "November 29, 2026";
-const dateModified = "2026-11-29T08:02:00Z";
+const lastUpdatedDate = formatContentDate(CONTENT_DATES.updates);
+const dateModified = toDateModified(CONTENT_DATES.updates);
 ---
 
 <Base

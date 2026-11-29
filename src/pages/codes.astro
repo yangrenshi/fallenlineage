@@ -2,21 +2,16 @@
 import Base from '../layouts/Base.astro';
 import CodeTable, { type ActiveCodeItem, type ExpiredCodeItem } from '../components/CodeTable.astro';
 import Faq from '../components/Faq.astro';
+import { CONTENT_DATES, formatContentDate, toDateModified } from '../data/contentDates';
 
 // Hard Rule #7: Title, H1, and canonical must remain identical
 const title = "Fallen Lineage Roblox Codes (November 2026)";
 const description = "Looking for working Fallen Lineage codes? Check our list of active Roblox codes for free Reset Orbs, reroll tokens, and lives, plus redemption steps.";
 const h1 = "Fallen Lineage Roblox Codes";
 
-// Hard Rule #1: Date dynamically evaluated at build time (never hardcoded)
-const now = new Date();
-const buildDateFormatted = new Intl.DateTimeFormat('en-US', {
-  month: 'long',
-  day: 'numeric',
-  year: 'numeric',
-  timeZone: 'UTC'
-}).format(now);
-const dateModified = now.toISOString();
+// Single source of truth for content review date
+const buildDateFormatted = formatContentDate(CONTENT_DATES.codes);
+const dateModified = toDateModified(CONTENT_DATES.codes);
 const datePublished = "2026-11-16T10:40:00Z";
 
 // Hard Rule #2: Verified active codes with required 4 columns
