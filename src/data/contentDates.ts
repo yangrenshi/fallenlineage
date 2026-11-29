@@ -4,6 +4,7 @@ export const CONTENT_DATES = {
   tierList: '2026-11-29',
   classes: '2026-11-19',
   beginner: '2026-11-19',
+  trello: '2026-11-29',
 } as const;
 
 /** Build a consistent UTC ISO-8601 dateModified timestamp without milliseconds. */

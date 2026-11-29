@@ -1,54 +1,90 @@
 ---
 import Base from '../layouts/Base.astro';
+import { CONTENT_DATES, formatContentDate, toDateModified } from '../data/contentDates';
 
-const title = "Fallen Lineage Trello – No Official Board (Real Discord & Group Links)";
-const description = "Searching for the Fallen Lineage Trello board? Learn why there is no official public board yet, avoid fake links, and find real Discord and community hubs.";
+const title = "Fallen Lineage Trello – Board Link, Codes Card & Status";
+const description = "The public Fallen Lineage Trello board (euMF9Ydo): what the lists cover, what its Codes card says, and whether the developers actually run it. Our codes list is checked daily.";
 const h1 = "Fallen Lineage Trello";
 
 const siblingLinks = [
   { title: "Roblox Codes", href: "/codes", desc: "Redeem reported working promo codes for free rolls." },
   { title: "Class Tier List", href: "/tier-list", desc: "Check community rankings and meta testing." },
-  { title: "Classes Guide", href: "/classes", desc: "Learn all 6 archetypes: Warrior, Mage, Rogue & more." }
+  { title: "Classes Guide", href: "/classes", desc: "Learn all 6 archetypes: Warrior, Mage, Rogue & more." },
+  { title: "Patch History", href: "/updates", desc: "Dated record of server restarts and balance changes." }
 ];
 
 const officialDiscordUrl = "https://discord.com/invite/CVXghKVQSH";
 const officialRobloxGroupUrl = "https://www.roblox.com/communities/889770537/odanos";
-const lastUpdatedDate = "November 16, 2026";
+const lastUpdatedDate = formatContentDate(CONTENT_DATES.trello);
+const dateModified = toDateModified(CONTENT_DATES.trello);
 ---
 
 <Base
   title={title}
   description={description}
   h1={h1}
+  dateModified={dateModified}
   siblingLinks={siblingLinks}
 >
   <div style="margin-bottom: 1.5rem;">
     <span class="badge badge-amber">Community Notice</span>
     <h1 style="margin-top: 0.75rem;">{h1}</h1>
     <div class="meta-banner">
-      <span><strong>Status:</strong> No Official Public Board</span>
+      <span><strong>Status:</strong> Public Community Board &bull; Not Developer-Verified</span>
       <span>&bull;</span>
       <span><strong>Fact-Checked:</strong> {lastUpdatedDate}</span>
     </div>
     <p>
-      Searching for the official <strong>Fallen Lineage Trello</strong>? Here is the honest, verified breakdown of where developer updates, balance notes, and game resources actually live.
+      Searching for the <strong>Fallen Lineage Trello</strong>? Here is the verified breakdown of the public community board, what it covers, and where official developer announcements actually live.
     </p>
   </div>
 
   <!-- Hero Truth Card: Top Most Prominent Section -->
   <section style="margin-top: 1.5rem; margin-bottom: 2.5rem;">
     <div class="card" style="border: 2px solid var(--accent-amber); background: linear-gradient(135deg, rgba(22, 27, 46, 0.95), rgba(12, 15, 25, 0.95)); padding: 2.25rem; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.08);">
-      <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem;">
-        <span class="badge" style="background-color: rgba(239, 68, 68, 0.15); color: #f87171; border: 1px solid rgba(239, 68, 68, 0.3); font-size: 0.85rem; padding: 0.35rem 0.85rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase;">
-          ⚠️ Direct Fact Check
+      <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem; flex-wrap: wrap;">
+        <span class="badge" style="background-color: rgba(245, 158, 11, 0.15); color: var(--accent-amber-light); border: 1px solid rgba(245, 158, 11, 0.35); font-size: 0.85rem; padding: 0.35rem 0.85rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase;">
+          📋 Board Verification
         </span>
-        <span class="badge badge-amber">Developer Status: Discord Only</span>
+        <span class="badge badge-amber">Community-Maintained &bull; Not Developer-Verified</span>
       </div>
       <h2 style="border: none; margin-top: 0.25rem; margin-bottom: 1rem; font-size: 1.75rem; color: #ffffff; letter-spacing: -0.01em;">
-        Fallen Lineage Does Not Have an Official Public Trello Board
+        A Public Fallen Lineage Trello Board Exists — But It Is Not a Changelog
       </h2>
-      <p style="font-size: 1.05rem; color: var(--text-secondary); line-height: 1.75; margin-bottom: 1.75rem;">
-        As of November 2026, the creator of Fallen Lineage (<strong>odanos</strong>) does <strong>not</strong> operate a verified public Trello workspace. All legitimate development roadmaps, patch previews, and reward announcements are communicated exclusively through the two official community channels below:
+      <p style="font-size: 1.05rem; color: var(--text-secondary); line-height: 1.75; margin-bottom: 1rem;">
+        A public Fallen Lineage board is live at <a href="https://trello.com/b/euMF9Ydo/fallen-lineage" target="_blank" rel="noopener noreferrer"><strong>Fallen Lineage Trello board</strong></a>. It is not run by the game's creator: the board was opened by a community account, the member list contains no developer account, and we found no statement from odanos claiming it. Treat it as a player-maintained mechanics reference, not developer-side news.
+      </p>
+      <p style="font-size: 1.02rem; color: var(--text-secondary); line-height: 1.75; margin-bottom: 1.25rem;">
+        The lists cover Race, Lineage, Origin, Class, Super classes, Gems, Buildings, Materials, Stats, Negative Effects, Positive Effects, Pets and FAQ cards. There is no Updates, Patch Notes or Changelog list — for version history see our <a href="/updates">Patch History</a> page.
+      </p>
+
+      <div class="table-wrapper" style="margin-bottom: 1rem;">
+        <table>
+          <thead>
+            <tr>
+              <th>Code</th>
+              <th>Board Codes card (last edited 23 November 2026)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>UPDATE2</code> / <code>400CCU</code> / <code>PARAGUAY</code> / <code>SOMANYSHUTDOWNS</code></td>
+              <td>Listed as available</td>
+            </tr>
+            <tr>
+              <td><code>AUTOHAUS</code> / <code>SAMUEL</code> / <code>SASE</code> / <code>HEYOO</code> / <code>UPDATE3</code></td>
+              <td>Not listed</td>
+            </tr>
+            <tr>
+              <td><code>mybelovedcrits</code></td>
+              <td>Listed as available</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p style="font-size: 0.98rem; color: var(--text-secondary); line-height: 1.7; margin-bottom: 1.75rem;">
+        The card was last edited on 23 November 2026 and still shows four codes that stopped working after the 27 November update, while five codes added on 27 November are missing. Our codes page is checked daily — <a href="/codes">Fallen Lineage codes</a>.
       </p>
 
       <div class="grid grid-cols-2" style="margin-top: 1.25rem; gap: 1.25rem;">
@@ -101,7 +137,7 @@ const lastUpdatedDate = "November 16, 2026";
   <section style="margin-top: 3rem;">
     <h2>Beware of Misleading Trello Links Online</h2>
     <p>
-      Several automated scrapers, YouTube descriptions, and low-quality wikis post incorrect Trello links for Fallen Lineage:
+      We link the real public board above. These circulated links are not Fallen Lineage:
     </p>
 
     <div class="callout">
@@ -123,7 +159,7 @@ const lastUpdatedDate = "November 16, 2026";
   <section style="margin-top: 3rem;">
     <h2>Where to Get Verified Game Information</h2>
     <p>
-      Since no public Trello exists, explore our verified wiki guides to master game mechanics and claim current rewards:
+      For anything that changes daily — codes and version history — use the pages below:
     </p>
     <div class="grid grid-cols-2" style="margin-top: 1.25rem;">
       <a href="/codes" class="card" style="text-decoration: none; display: block;">
