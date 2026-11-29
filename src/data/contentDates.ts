@@ -2,6 +2,8 @@ export const CONTENT_DATES = {
   codes: '2026-11-29',
   updates: '2026-11-29',
   tierList: '2026-11-29',
+  classes: '2026-11-19',
+  beginner: '2026-11-19',
 } as const;
 
 /** Build a consistent UTC ISO-8601 dateModified timestamp without milliseconds. */

@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import { CONTENT_DATES, formatContentDate, toDateModified } from '../data/contentDates';
 
 const title = "Fallen Lineage Classes – All Classes & How They Play";
 const description = "Discover all 6 Fallen Lineage classes: Warrior, Rogue, Mage, Lancer, Bard, and Archer. Explore detailed playstyles, roles, and character archetypes.";
@@ -11,8 +12,8 @@ const siblingLinks = [
   { title: "Roblox Codes", href: "/codes", desc: "Claim active Reset Orbs, Reroll Tokens, and Lives." }
 ];
 
-const lastUpdatedDate = "November 19, 2026";
-const dateModified = "2026-11-19T05:10:00Z";
+const lastUpdatedDate = formatContentDate(CONTENT_DATES.classes);
+const dateModified = toDateModified(CONTENT_DATES.classes);
 
 const classesList = [
   {

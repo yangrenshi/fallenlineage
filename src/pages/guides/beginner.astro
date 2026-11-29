@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Faq from '../../components/Faq.astro';
+import { CONTENT_DATES, formatContentDate, toDateModified } from '../../data/contentDates';
 
 const title = "Fallen Lineage Beginner Guide";
 const description = "Master your first hour in Fallen Lineage with our essential beginner guide. Learn currency progression, combat basics, common pitfalls, and leveling paths.";
@@ -27,8 +28,8 @@ const faqItems = [
   }
 ];
 
-const lastUpdatedDate = "November 19, 2026";
-const dateModified = "2026-11-19T05:10:00Z";
+const lastUpdatedDate = formatContentDate(CONTENT_DATES.beginner);
+const dateModified = toDateModified(CONTENT_DATES.beginner);
 ---
 
 <Base
