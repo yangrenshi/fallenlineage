@@ -107,6 +107,8 @@ const schemaData = isHome
       />
     )}
     <!-- PVUV.ai 流量统计（内置 Bot 识别与清洗） -->
+    <link rel="preconnect" href="https://www.pvuv.ai" crossorigin />
+    <link rel="dns-prefetch" href="https://in.pvuv.ai" />
     <script is:inline>window.pvuv=window.pvuv||function(){(window.pvuv.q=window.pvuv.q||[]).push(arguments)}</script>
     <script
       defer
@@ -144,5 +146,32 @@ const schemaData = isHome
       </div>
     </main>
     <Footer />
+    <script is:inline>
+      (function () {
+        document.addEventListener('click', function (e) {
+          if (typeof window.pvuv !== 'function') return;
+          var copyBtn = e.target && e.target.closest ? e.target.closest('.btn-copy,[data-code]') : null;
+          if (copyBtn) {
+            window.pvuv('event', 'copy_code', { code: copyBtn.getAttribute('data-code') || '', page: window.location.pathname });
+            return;
+          }
+          var card = e.target && e.target.closest ? e.target.closest('.sibling-card') : null;
+          if (card) {
+            window.pvuv('event', 'guide_click', { target: card.getAttribute('href') || '', page: window.location.pathname });
+          }
+        }, { passive: true });
+
+        var readFired = false;
+        window.addEventListener('scroll', function () {
+          if (readFired || typeof window.pvuv !== 'function') return;
+          var h = document.documentElement;
+          var ratio = (window.scrollY + window.innerHeight) / Math.max(h.scrollHeight, 1);
+          if (ratio >= 0.75) {
+            readFired = true;
+            window.pvuv('event', 'read_75', { page: window.location.pathname });
+          }
+        }, { passive: true });
+      })();
+    </script>
   </body>
 </html>
