@@ -2,7 +2,7 @@ export const CONTENT_DATES = {
   codes: '2026-11-29',
   updates: '2026-11-29',
   tierList: '2026-11-29',
-  classes: '2026-11-19',
+  classes: '2026-12-01',
   beginner: '2026-11-19',
   trello: '2026-11-29',
 } as const;

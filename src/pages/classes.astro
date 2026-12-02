@@ -138,4 +138,582 @@ const classesList = [
       Players can switch classes using Reroll Tokens obtained from dungeon milestones or promo codes. Check our <a href="/codes">Roblox Codes</a> page for active token rewards to test new playstyles without losing overall progression. If a reroll code stops working after a server restart, our <a href="/trello">Fallen Lineage Trello</a> page tracks where the developers post shutdown notices.
     </p>
   </section>
+
+  <!-- Block 1: Super Classes -->
+  <section id="super-classes" style="margin-top: 3.5rem;">
+    <h2>Super Classes (Level 20+ Advancements)</h2>
+    <p>
+      Once your character reaches Level 20 (per community Trello board) and clears the Home Portal trial, each of the 6 base classes branches into 3 specialized Super Classes. Whenever the game updates classes, this section must be synchronized immediately. Check our <a href="/updates">patch history</a> for recent build timestamps and our <a href="/tier-list">tier list</a> for ongoing ranking evaluations.
+    </p>
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Super Class</th>
+            <th>Base Class</th>
+            <th>Unlock Condition</th>
+            <th>Difference from Base Class</th>
+            <th>Summary</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Knight</strong></td>
+            <td>Warrior</td>
+            <td>Level 20 + Home Portal trial (per community Trello board)</td>
+            <td>Adds ally-targeted protection (<em>Vow of Protection</em> granting Guarded and Fortify) and Holy-elemental burst (<em>Judgement</em> applying Blind).</td>
+            <td>Dedicated party protector with Holy damage scaling.</td>
+          </tr>
+          <tr>
+            <td><strong>Sellsword</strong></td>
+            <td>Warrior</td>
+            <td>Level 20 + Home Portal trial (per community Trello board)</td>
+            <td>Introduces <em>Contract</em> (damage bonus and HP restore on kill) and <em>Stance Shift</em> to toggle between Attacking and Defending stances with guaranteed crit setup.</td>
+            <td>Flexible stance-switching bruiser with sustain.</td>
+          </tr>
+          <tr>
+            <td><strong>Berserker</strong></td>
+            <td>Warrior</td>
+            <td>Level 20 + Home Portal trial (per community Trello board)</td>
+            <td>Shifts to dual-wielding, self-buffing, lifesteal, and low-HP risk-reward skills (<em>Blood Frenzy</em> and <em>Reckless Attack</em>, per community Trello board).</td>
+            <td>High-risk melee carry that scales on missing HP.</td>
+          </tr>
+          <tr>
+            <td><strong>Duelist</strong></td>
+            <td>Rogue</td>
+            <td>Level 20 + Home Portal trial (per community Trello board)</td>
+            <td>Locks a single target into a 1v1 <em>Duel</em> (<em>Challenge</em>) and adds Counter/<em>Riposte</em> retaliation triggers on dodge or hit.</td>
+            <td>1v1 isolation specialist with counter-attack scaling.</td>
+          </tr>
+          <tr>
+            <td><strong>Assassin</strong></td>
+            <td>Rogue</td>
+            <td>Level 20 + Home Portal trial (per community Trello board)</td>
+            <td>Community reports conflict on this value — verify in game (skills not yet documented on the community Trello board).</td>
+            <td>Burst-oriented Rogue branch pending full skill verification.</td>
+          </tr>
+          <tr>
+            <td><strong>Outlaw</strong></td>
+            <td>Rogue</td>
+            <td>Level 20 + Home Portal trial (per community Trello board)</td>
+            <td>Community reports conflict on this value — verify in game (skills not yet documented on the community Trello board).</td>
+            <td>Utility Rogue branch pending full skill verification.</td>
+          </tr>
+          <tr>
+            <td><strong>Priest</strong></td>
+            <td>Mage</td>
+            <td>Level 20 + Home Portal trial (per community Trello board)</td>
+            <td>Community reports conflict on this value — verify in game (skills not yet documented on the community Trello board).</td>
+            <td>Support/healing Mage branch pending full skill verification.</td>
+          </tr>
+          <tr>
+            <td><strong>Druid</strong></td>
+            <td>Mage</td>
+            <td>Level 20 + Home Portal trial (per community Trello board)</td>
+            <td>Adds party-wide <em>Regen</em> (<em>Wild Growth</em>) alongside Poison and Slow debuff control (<em>Thornroot</em>, per community Trello board).</td>
+            <td>Sustained party healer with DoT and speed control.</td>
+          </tr>
+          <tr>
+            <td><strong>Pyromancer</strong></td>
+            <td>Mage</td>
+            <td>Level 20 + Home Portal trial (per community Trello board)</td>
+            <td>Specializes in multi-target <em>Burn</em> stacking (<em>Ignite</em>) and consuming Burn stacks for burst Fire damage and splash (<em>Detonate</em>).</td>
+            <td>AoE Fire DPS built around Burn stack detonation.</td>
+          </tr>
+          <tr>
+            <td><strong>Sentinel</strong></td>
+            <td>Lancer</td>
+            <td>Level 20 + Home Portal trial (per community Trello board)</td>
+            <td>Expands defensive utility with party-wide <em>Fortify</em> and <em>Rallying</em> (<em>Shield Wall</em>) plus counter-stance <em>Vigil</em> physical damage.</td>
+            <td>Frontline defensive anchor for co-op parties.</td>
+          </tr>
+          <tr>
+            <td><strong>Dragoon</strong></td>
+            <td>Lancer</td>
+            <td>Level 20 + Home Portal trial (per community Trello board)</td>
+            <td>Adds aerial <em>Leap</em> (granting Airborne) and armor-piercing <em>Skewer</em> with Bleed and Vulnerable mastery paths.</td>
+            <td>High-mobility armor piercer with backline cleave.</td>
+          </tr>
+          <tr>
+            <td><strong>Gladiator</strong></td>
+            <td>Lancer</td>
+            <td>Level 20 + Home Portal trial (per community Trello board)</td>
+            <td>Builds <em>Favor</em> stacks via <em>Crowd Pleaser</em> and spends them on <em>Spear Throw</em> for scaling damage, Daze, or sub-30% non-boss executes.</td>
+            <td>Momentum-based brawler with Favor resource scaling.</td>
+          </tr>
+          <tr>
+            <td><strong>Herald</strong></td>
+            <td>Bard</td>
+            <td>Level 20 + Home Portal trial (per community Trello board)</td>
+            <td>Community reports conflict on this value — verify in game (skills not yet documented on the community Trello board).</td>
+            <td>Support Bard branch pending full skill verification.</td>
+          </tr>
+          <tr>
+            <td><strong>Skald</strong></td>
+            <td>Bard</td>
+            <td>Level 20 + Home Portal trial (per community Trello board)</td>
+            <td>Community reports conflict on this value — verify in game (skills not yet documented on the community Trello board).</td>
+            <td>Offensive/hybrid Bard branch pending full skill verification.</td>
+          </tr>
+          <tr>
+            <td><strong>Jester</strong></td>
+            <td>Bard</td>
+            <td>Level 20 + Home Portal trial (per community Trello board)</td>
+            <td>Community reports conflict on this value — verify in game (skills not yet documented on the community Trello board).</td>
+            <td>Disruption Bard branch pending full skill verification.</td>
+          </tr>
+          <tr>
+            <td><strong>Marksman</strong></td>
+            <td>Archer</td>
+            <td>Level 20 + Home Portal trial (per community Trello board)</td>
+            <td>Adds AoE Slow (<em>Volley</em>), armor-ignoring crits, and <em>Steady Aim</em> + <em>Keen</em> setup for guaranteed high-damage critical shots.</td>
+            <td>Precision sniper with guaranteed crit windows.</td>
+          </tr>
+          <tr>
+            <td><strong>Gunner</strong></td>
+            <td>Archer</td>
+            <td>Level 20 + Home Portal trial (per community Trello board)</td>
+            <td>Switches to firearm skills (<em>Blast</em> and <em>Scattershot</em>) with Burn, AoE Stun, Hidden, or Reload mechanics, balanced by misfire risk.</td>
+            <td>High-variance Fire/AoE ranged damage dealer.</td>
+          </tr>
+          <tr>
+            <td><strong>Ranger</strong></td>
+            <td>Archer</td>
+            <td>Level 20 + Home Portal trial (per community Trello board)</td>
+            <td>Summons an untargetable hawk for follow-up attacks (<em>Call Hawks</em>) and deploys <em>Snare Trap</em> to stun enemies after their turn.</td>
+            <td>Pet-assisted archer with turn-delay trap control.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size: 0.875rem; color: var(--text-muted); margin-top: 0.75rem;">
+      Last verified: December 1, 2026. Values marked "not disclosed" are not published by the developers; we do not estimate them.
+    </p>
+  </section>
+
+  <!-- Block 2: Races & Lineages -->
+  <section id="races-and-lineages" style="margin-top: 3.5rem;">
+    <h2>Races &amp; Lineages</h2>
+    <p>
+      Each character rolls a base Race and a race-specific Lineage (sub-race) that modifies passive stats and racial abilities. Rerolling your Race also replaces your Lineage. For free reroll opportunities, check active <a href="/codes">Fallen Lineage codes</a>.
+    </p>
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Race</th>
+            <th>Rarity / Drop Rate</th>
+            <th>Associated Lineages</th>
+            <th>Recommended Playstyle</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Sobekan</strong></td>
+            <td>Common — 60% tier rate (per community Trello board)</td>
+            <td>Tebtun, Gebelin</td>
+            <td>Tank / Frontline survivability builds</td>
+          </tr>
+          <tr>
+            <td><strong>Anubar</strong></td>
+            <td>Rare — 25% tier rate (per community Trello board)</td>
+            <td>Imyut, Kynan, Asyar</td>
+            <td>Execute / Cull builds across Strength, Spirit, or Agility</td>
+          </tr>
+          <tr>
+            <td><strong>Kepra</strong></td>
+            <td>Rare — 25% tier rate (per community Trello board)</td>
+            <td>Gorab, Gebelin</td>
+            <td>Sustain / Healing-focused dungeon runs</td>
+          </tr>
+          <tr>
+            <td><strong>Sekmar</strong></td>
+            <td>Epic — 11% tier rate (per community Trello board)</td>
+            <td>Sacmis</td>
+            <td>Fire / Burn status-stacking builds</td>
+          </tr>
+          <tr>
+            <td><strong>Neftis</strong></td>
+            <td>Legendary — 3.5% tier rate (per community Trello board)</td>
+            <td>Drop rate not disclosed by the developers (lineages undocumented)</td>
+            <td>Community reports conflict on this value — verify in game</td>
+          </tr>
+          <tr>
+            <td><strong>Osiran</strong></td>
+            <td>Legendary — 3.5% tier rate (per community Trello board)</td>
+            <td>Drop rate not disclosed by the developers (lineages undocumented)</td>
+            <td>Community reports conflict on this value — verify in game</td>
+          </tr>
+          <tr>
+            <td><strong>Atenor</strong></td>
+            <td>Mythic — 0.5% tier rate (per community Trello board)</td>
+            <td>Drop rate not disclosed by the developers (lineages undocumented)</td>
+            <td>Community reports conflict on this value — verify in game</td>
+          </tr>
+          <tr>
+            <td><strong>Setari</strong></td>
+            <td>Mythic — 0.5% tier rate (per community Trello board)</td>
+            <td>Drop rate not disclosed by the developers (lineages undocumented)</td>
+            <td>Community reports conflict on this value — verify in game</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 style="margin-top: 2rem;">Documented Lineages (Sub-Races)</h3>
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Lineage</th>
+            <th>Source Race</th>
+            <th>Stat &amp; Skill Bonus</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Tebtun</strong></td>
+            <td>Sobekan</td>
+            <td>+5% Max HP (Common 60% tier rate, per community Trello board)</td>
+          </tr>
+          <tr>
+            <td><strong>Gebelin</strong></td>
+            <td>Sobekan / Kepra</td>
+            <td>+5% Max HP (Rare 25% tier rate, per community Trello board)</td>
+          </tr>
+          <tr>
+            <td><strong>Imyut</strong></td>
+            <td>Anubar</td>
+            <td>+10% Strength; Cull variant heals for 10% Max HP (Common 60% tier rate, per community Trello board)</td>
+          </tr>
+          <tr>
+            <td><strong>Kynan</strong></td>
+            <td>Anubar</td>
+            <td>+10% Spirit; Cull variant transfers harmful statuses to lowest-HP enemy (Rare 25% tier rate, per community Trello board)</td>
+          </tr>
+          <tr>
+            <td><strong>Asyar</strong></td>
+            <td>Anubar</td>
+            <td>+10% Agility; Cull variant makes critical hits execute at 12% HP (Epic 11% tier rate, per community Trello board)</td>
+          </tr>
+          <tr>
+            <td><strong>Gorab</strong></td>
+            <td>Kepra</td>
+            <td>+5% Max HP; Dawn variant heals (Common 60% tier rate, per community Trello board)</td>
+          </tr>
+          <tr>
+            <td><strong>Sacmis</strong></td>
+            <td>Sekmar</td>
+            <td>+10% Fire; Breath variant makes damaging skills apply 1 Burn (Rare 25% tier rate, per community Trello board)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size: 0.875rem; color: var(--text-muted); margin-top: 0.75rem;">
+      Last verified: December 1, 2026. Values marked "not disclosed" are not published by the developers; we do not estimate them.
+    </p>
+  </section>
+
+  <!-- Block 3: Skill Gems -->
+  <section id="skill-gems" style="margin-top: 3.5rem;">
+    <h2>Skill Gems</h2>
+    <p>
+      Skill Gems are slotted into active abilities at the <strong>Gem Cutter</strong> building to modify energy costs, targeting, or secondary combat triggers.
+    </p>
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Gem Name</th>
+            <th>Effect</th>
+            <th>Slot</th>
+            <th>How to Obtain</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Bloodprice</strong></td>
+            <td>Skills cost 4% HP instead of Energy (per community Trello board).</td>
+            <td>Active Skill Slot (Gem Cutter)</td>
+            <td>Community reports conflict on this value — verify in game</td>
+          </tr>
+          <tr>
+            <td><strong>Burst</strong></td>
+            <td>Immediately bursts all debuffs on the target; adds +1 turn cooldown (per community Trello board).</td>
+            <td>Active Skill Slot (Gem Cutter)</td>
+            <td>Community reports conflict on this value — verify in game</td>
+          </tr>
+          <tr>
+            <td><strong>Chain</strong></td>
+            <td>Effect not documented yet — community reports pending</td>
+            <td>Active Skill Slot (Gem Cutter)</td>
+            <td>Community reports conflict on this value — verify in game</td>
+          </tr>
+          <tr>
+            <td><strong>Charge</strong></td>
+            <td>Effect not documented yet — community reports pending</td>
+            <td>Active Skill Slot (Gem Cutter)</td>
+            <td>Community reports conflict on this value — verify in game</td>
+          </tr>
+          <tr>
+            <td><strong>Contagion</strong></td>
+            <td>Spreads statuses onto other enemies; skill retains 75% power (per community Trello board).</td>
+            <td>Active Skill Slot (Gem Cutter)</td>
+            <td>Community reports conflict on this value — verify in game</td>
+          </tr>
+          <tr>
+            <td><strong>Echo</strong></td>
+            <td>Repeats the previous skill for free at the start of your next turn at 50% damage, applying the same stun and critting if the original crit (per community Trello board).</td>
+            <td>Active Skill Slot (Gem Cutter)</td>
+            <td>Community reports conflict on this value — verify in game</td>
+          </tr>
+          <tr>
+            <td><strong>Momentum</strong></td>
+            <td>Taking down an enemy grants another action once per round (per community Trello board).</td>
+            <td>Active Skill Slot (Gem Cutter)</td>
+            <td>Community reports conflict on this value — verify in game</td>
+          </tr>
+          <tr>
+            <td><strong>Nova</strong></td>
+            <td>Turns skill damage and status effects into AoE; deals 50% less damage (per community Trello board).</td>
+            <td>Active Skill Slot (Gem Cutter)</td>
+            <td>Community reports conflict on this value — verify in game</td>
+          </tr>
+          <tr>
+            <td><strong>Overload</strong></td>
+            <td>Spends all remaining Energy; increases damage by 40% per extra Energy spent (per community Trello board).</td>
+            <td>Active Skill Slot (Gem Cutter)</td>
+            <td>Community reports conflict on this value — verify in game</td>
+          </tr>
+          <tr>
+            <td><strong>Renewal</strong></td>
+            <td>Restores 2.5% Max HP; skill retains 75% of its original power (per community Trello board).</td>
+            <td>Active Skill Slot (Gem Cutter)</td>
+            <td>Community reports conflict on this value — verify in game</td>
+          </tr>
+          <tr>
+            <td><strong>Retaliate</strong></td>
+            <td>Delays skill until an enemy hits you, taunts all enemies, and grants 180% power; wasted if not hit (per community Trello board).</td>
+            <td>Active Skill Slot (Gem Cutter)</td>
+            <td>Community reports conflict on this value — verify in game</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size: 0.875rem; color: var(--text-muted); margin-top: 0.75rem;">
+      Last verified: December 1, 2026. Values marked "not disclosed" are not published by the developers; we do not estimate them.
+    </p>
+  </section>
+
+  <!-- Block 4: Buildings -->
+  <section id="buildings" style="margin-top: 3.5rem;">
+    <h2>Hub Buildings</h2>
+    <p>
+      Safe hub facilities handle gear upgrades, skill gem slotting, pet hatching, storage, and Level 20+ Super Class advancement trials.
+    </p>
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Building</th>
+            <th>Unlock Condition</th>
+            <th>Function / Output</th>
+            <th>Build Cost</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Blacksmith</strong></td>
+            <td>Not disclosed by the developers</td>
+            <td>Salvage gear for Materials; upgrade equipped gear stats (per community Trello board).</td>
+            <td>Cost not disclosed by the developers</td>
+          </tr>
+          <tr>
+            <td><strong>Market</strong></td>
+            <td>Not disclosed by the developers</td>
+            <td>Community reports conflict on this value — verify in game</td>
+            <td>Cost not disclosed by the developers</td>
+          </tr>
+          <tr>
+            <td><strong>Trading Hall</strong></td>
+            <td>Not disclosed by the developers</td>
+            <td>Trade materials with friends or gift items (per community Trello board).</td>
+            <td>Cost not disclosed by the developers</td>
+          </tr>
+          <tr>
+            <td><strong>Training Ground</strong></td>
+            <td>Not disclosed by the developers</td>
+            <td>Practice abilities and timing against varied enemies, including Armored targets (per community Trello board).</td>
+            <td>Cost not disclosed by the developers</td>
+          </tr>
+          <tr>
+            <td><strong>Keep</strong></td>
+            <td>Not disclosed by the developers</td>
+            <td>Store items between character files (per community Trello board).</td>
+            <td>Cost not disclosed by the developers</td>
+          </tr>
+          <tr>
+            <td><strong>Portal</strong></td>
+            <td>Level 20+ (per community Trello board)</td>
+            <td>Required to enter Super Class advancement trials (per community Trello board).</td>
+            <td>Cost not disclosed by the developers</td>
+          </tr>
+          <tr>
+            <td><strong>Bloodlines Hall</strong></td>
+            <td>Not disclosed by the developers</td>
+            <td>Community reports conflict on this value — verify in game</td>
+            <td>Cost not disclosed by the developers</td>
+          </tr>
+          <tr>
+            <td><strong>Gem Cutter</strong></td>
+            <td>Not disclosed by the developers</td>
+            <td>Slot Skill Gems into active abilities (per community Trello board).</td>
+            <td>Cost not disclosed by the developers</td>
+          </tr>
+          <tr>
+            <td><strong>Stable</strong></td>
+            <td>Not disclosed by the developers</td>
+            <td>Hatch pets, equip them in battles, or send them to gather loot in explored areas (per community Trello board).</td>
+            <td>Cost not disclosed by the developers</td>
+          </tr>
+          <tr>
+            <td><strong>Guildhall</strong></td>
+            <td>Not disclosed by the developers</td>
+            <td>Join guilds, Raids, and Hunts (per community Trello board).</td>
+            <td>Cost not disclosed by the developers</td>
+          </tr>
+          <tr>
+            <td><strong>Arena</strong></td>
+            <td>Not disclosed by the developers</td>
+            <td>Community reports conflict on this value — verify in game</td>
+            <td>Cost not disclosed by the developers</td>
+          </tr>
+          <tr>
+            <td><strong>Chapel</strong></td>
+            <td>Not disclosed by the developers</td>
+            <td>Community reports conflict on this value — verify in game</td>
+            <td>Cost not disclosed by the developers</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size: 0.875rem; color: var(--text-muted); margin-top: 0.75rem;">
+      Last verified: December 1, 2026. Values marked "not disclosed" are not published by the developers; we do not estimate them.
+    </p>
+  </section>
+
+  <!-- Block 5: Status Effects -->
+  <section id="status-effects" style="margin-top: 3.5rem;">
+    <h2>Combat Status Effects (Positive &amp; Negative)</h2>
+    <p>
+      Turn-based encounters revolve around stacking buffs and debuffs. Because scaling and turn counts depend on individual skills and upgrades, unverified durations are not estimated below.
+    </p>
+
+    <h3 style="margin-top: 1.5rem;">Positive Effects (Buffs)</h3>
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Effect Name</th>
+            <th>Trigger / Source</th>
+            <th>Duration</th>
+            <th>Effect &amp; Removal</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Guarded</strong></td>
+            <td>Knight's Vow of Protection</td>
+            <td>Varies by skill / upgrade</td>
+            <td>Redirects or protects an ally; interacts with Oathbroken. Expires after turn count.</td>
+          </tr>
+          <tr>
+            <td><strong>Haste</strong></td>
+            <td>Class / support buffs</td>
+            <td>Varies by skill</td>
+            <td>Causes basic attacks to hit twice (does not apply to active skills). Expires after turn count.</td>
+          </tr>
+          <tr>
+            <td><strong>Fortify</strong></td>
+            <td>Knight / Sentinel defensive skills</td>
+            <td>Varies by skill</td>
+            <td>Reduces incoming damage during active turns. Expires after turn count.</td>
+          </tr>
+          <tr>
+            <td><strong>Regen</strong></td>
+            <td>Druid's Wild Growth</td>
+            <td>Varies by skill</td>
+            <td>Restores health incrementally at turn intervals. Expires after turn count.</td>
+          </tr>
+          <tr>
+            <td><strong>Inspire</strong></td>
+            <td>Bard / Gladiator (Roar of the Crowd)</td>
+            <td>Varies by skill</td>
+            <td>Increases outgoing damage for affected allies. Expires after turn count.</td>
+          </tr>
+          <tr>
+            <td><strong>Opening</strong></td>
+            <td>Sellsword's Stance Shift</td>
+            <td>Until next attack</td>
+            <td>Guarantees a critical hit on the Sellsword's next attack. Consumed on hit.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 style="margin-top: 2rem;">Negative Effects (Debuffs)</h3>
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Effect Name</th>
+            <th>Trigger / Source</th>
+            <th>Duration</th>
+            <th>Effect &amp; Removal</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Burn</strong></td>
+            <td>Pyromancer Ignite / Gunner Hot Shot</td>
+            <td>Decays by 1 stack per turn</td>
+            <td>Deals Fire damage at the start of each turn, scaling with user level and Status Power; consumed by Detonate.</td>
+          </tr>
+          <tr>
+            <td><strong>Marked</strong></td>
+            <td>Hunter / targeting skills</td>
+            <td>Varies by skill</td>
+            <td>Increases enemy targeting frequency and incoming critical strike chance; reacts with Unguarded.</td>
+          </tr>
+          <tr>
+            <td><strong>Unguarded</strong></td>
+            <td>Marked reaction / break skills</td>
+            <td>Until next incoming hit</td>
+            <td>Forces the next hit against the target to be a guaranteed critical strike that cannot be dodged or blocked. Consumed on hit.</td>
+          </tr>
+          <tr>
+            <td><strong>Stun</strong></td>
+            <td>Slow + Slow, Vulnerable + Plummet Strike, or Gunner Thunderclap</td>
+            <td>Skips target's turn</td>
+            <td>Prevents the afflicted unit from acting on its turn. Clears after skipped turn.</td>
+          </tr>
+          <tr>
+            <td><strong>Vulnerable</strong></td>
+            <td>Dragoon Skewer / debuff skills</td>
+            <td>Varies by skill</td>
+            <td>Increases damage taken by the target and combos with Plummet Strike to trigger Stun. Expires after turn count.</td>
+          </tr>
+          <tr>
+            <td><strong>Bleed</strong></td>
+            <td>Dragoon / Gladiator bleed skills</td>
+            <td>Varies by skill</td>
+            <td>Applies physical damage over time and enables Bloodsport synergy bonuses. Expires or cleansed.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size: 0.875rem; color: var(--text-muted); margin-top: 0.75rem;">
+      Last verified: December 1, 2026. Values marked "not disclosed" are not published by the developers; we do not estimate them.
+    </p>
+  </section>
 </Base>
