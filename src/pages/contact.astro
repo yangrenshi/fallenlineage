@@ -1,0 +1,45 @@
+---
+import Base from '../layouts/Base.astro';
+
+const title = "Contact Us – Fallen Lineage Wiki";
+const description = "Get in touch with the Fallen Lineage Wiki editorial team to report expired codes, suggest game corrections, or ask privacy and advertising questions.";
+const h1 = "Contact Fallen Lineage Wiki";
+const dateModified = "2026-12-04T08:00:00Z";
+---
+
+<Base title={title} description={description} h1={h1} dateModified={dateModified}>
+  <div style="margin-bottom: 1.5rem;">
+    <span class="badge badge-amber">Support &amp; Corrections</span>
+    <h1 style="margin-top: 0.75rem;">{h1}</h1>
+    <div class="meta-banner">
+      <span><strong>Email:</strong> support@fallenlineage.org</span>
+      <span>&bull;</span>
+      <span><strong>Response Window:</strong> 24–48 Hours</span>
+    </div>
+    <p>
+      Have you spotted an expired promo code, a newly discovered Super Class mechanic, or a broken link on <strong>fallenlineage.org</strong>? We welcome community feedback and factual corrections.
+    </p>
+  </div>
+
+  <section>
+    <h2>Direct Contact</h2>
+    <div class="card" style="padding: 1.75rem;">
+      <h3 style="margin-top: 0; color: var(--accent-amber-light);">Editorial &amp; Support Inbox</h3>
+      <p style="margin-bottom: 0.75rem;">
+        Please send all inquiries—including code verification reports, copyright/takedown requests, privacy questions, and partnership inquiries—to:
+      </p>
+      <p style="font-size: 1.15rem; font-weight: 700; margin-bottom: 0;">
+        <a href="mailto:support@fallenlineage.org">support@fallenlineage.org</a>
+      </p>
+    </div>
+  </section>
+
+  <section style="margin-top: 2.5rem;">
+    <h2>What to Include in Correction Reports</h2>
+    <ul>
+      <li>The exact page URL on <code>fallenlineage.org</code> (for example, <code>/codes</code> or <code>/classes</code>).</li>
+      <li>The specific code, skill tooltip, or stat that needs updating.</li>
+      <li>A screenshot or reference link from the official game or Discord announcement if available.</li>
+    </ul>
+  </section>
+</Base>

@@ -1,0 +1,49 @@
+---
+import Base from '../layouts/Base.astro';
+
+const title = "About Fallen Lineage Wiki – Unofficial Player Database";
+const description = "Learn about Fallen Lineage Wiki (fallenlineage.org), an independent community-run resource for Roblox Fallen Lineage players, our mission, and disclaimer.";
+const h1 = "About Fallen Lineage Wiki";
+const dateModified = "2026-12-04T08:00:00Z";
+---
+
+<Base title={title} description={description} h1={h1} dateModified={dateModified}>
+  <div style="margin-bottom: 1.5rem;">
+    <span class="badge badge-amber">About Us</span>
+    <h1 style="margin-top: 0.75rem;">{h1}</h1>
+    <div class="meta-banner">
+      <span><strong>Site:</strong> fallenlineage.org</span>
+      <span>&bull;</span>
+      <span><strong>Affiliation:</strong> Independent Fan Resource</span>
+    </div>
+    <p>
+      <strong>Fallen Lineage Wiki</strong> (<code>fallenlineage.org</code>) is an independent, community-driven reference guide built for players of the turn-based roguelite RPG <em>Fallen Lineage</em> on Roblox.
+    </p>
+  </div>
+
+  <section>
+    <h2>Our Purpose</h2>
+    <p>
+      Because <em>Fallen Lineage</em> features permadeath dungeon mechanics, hidden alignment requirements, and fast-moving server patches, players often struggle with outdated rumors and broken links. Our goal is to maintain a structured, verifiable database covering active promo codes, base and super class progressions, race and lineage mechanics, skill gems, and beginner survival checklists.
+    </p>
+  </section>
+
+  <section style="margin-top: 2.5rem;">
+    <h2>Non-Affiliation Disclaimer</h2>
+    <div class="callout callout-info" style="padding: 1.5rem;">
+      <p style="margin-bottom: 0.75rem;">
+        <strong>Fallen Lineage Wiki is an unofficial fan website.</strong> We are <strong>not</strong> affiliated with, endorsed by, sponsored by, or officially connected to the game's developer (<strong>odanos</strong>) or <strong>Roblox Corporation</strong>.
+      </p>
+      <p style="margin-bottom: 0;">
+        All game names, class titles, item names, and trademarks belong to their respective owners and are used here strictly for informational and editorial reference.
+      </p>
+    </div>
+  </section>
+
+  <section style="margin-top: 2.5rem;">
+    <h2>How We Source Information</h2>
+    <p>
+      Every guide and code entry on this site is cross-checked against public developer broadcasts, the official Roblox game API, and community testing. Whenever a value or reward is not officially published, we explicitly mark it as undisclosed rather than guessing. Read our full <a href="/editorial-policy">Editorial Policy</a> or reach out via our <a href="/contact">Contact page</a> if you spot an error.
+    </p>
+  </section>
+</Base>

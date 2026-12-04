@@ -1,0 +1,46 @@
+---
+import Base from '../layouts/Base.astro';
+
+const title = "Editorial Policy & Fact-Checking Standards – Fallen Lineage Wiki";
+const description = "How Fallen Lineage Wiki verifies Roblox promo codes, game updates, class mechanics, and tier status without fabricating unconfirmed numbers.";
+const h1 = "Editorial Policy & Fact-Checking";
+const dateModified = "2026-12-04T08:00:00Z";
+---
+
+<Base title={title} description={description} h1={h1} dateModified={dateModified}>
+  <div style="margin-bottom: 1.5rem;">
+    <span class="badge badge-amber">Trust &amp; Transparency</span>
+    <h1 style="margin-top: 0.75rem;">{h1}</h1>
+    <div class="meta-banner">
+      <span><strong>Standard:</strong> Evidence-First Documentation</span>
+      <span>&bull;</span>
+      <span><strong>Updated:</strong> December 4, 2026</span>
+    </div>
+    <p>
+      Accuracy matters in a roguelite RPG where wasted Reroll Tokens or incorrect class assumptions can cost hours of progress. This page explains how <strong>Fallen Lineage Wiki</strong> collects, verifies, and updates every guide.
+    </p>
+  </div>
+
+  <section>
+    <h2>1. Source Hierarchy</h2>
+    <ul>
+      <li><strong>Primary Official Signals:</strong> Roblox game metadata API (build timestamps, visit milestones), in-game UI tooltips, and verified announcements in the official Discord server.</li>
+      <li><strong>Community Reference Boards:</strong> Public player-maintained boards (such as the <a href="/trello">community Trello board</a>) are used as structural references and explicitly labeled as community-maintained rather than developer-run.</li>
+      <li><strong>Independent Cross-Checking:</strong> Gameplay videos and multi-player community reports are used to confirm active promo codes and skill behaviors.</li>
+    </ul>
+  </section>
+
+  <section style="margin-top: 2.5rem;">
+    <h2>2. Zero-Fabrication Rule</h2>
+    <p>
+      When developers have not published exact figures—such as building costs, undisclosed code rewards, or unverified class tier rankings—we label them transparently as <em>"Not disclosed by the developers"</em>, <em>"Pending Verification"</em>, or <em>"Community reports conflict"</em>. We never invent placeholder numbers or speculative patch notes.
+    </p>
+  </section>
+
+  <section style="margin-top: 2.5rem;">
+    <h2>3. Update &amp; Correction Process</h2>
+    <p>
+      Each core database page displays a clear content review date (<code>Last updated</code>, <code>Verified</code>, or <code>Last Synchronized</code>) reflecting when its data was last checked against live game builds. Readers can report outdated codes or mechanics anytime via <a href="/contact">Contact Us</a>.
+    </p>
+  </section>
+</Base>
